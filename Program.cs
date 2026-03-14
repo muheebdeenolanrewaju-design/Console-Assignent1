@@ -203,7 +203,7 @@ else
 
  // Challenge 5 – Complex 5-Variable Logic 
 
- bool paidFees = true, hasIDCard = true, hasDoneMatric = false, hasDoneRegistration = false, isCitizen = false;
+ /*bool paidFees = true, hasIDCard = true, hasDoneMatric = false, hasDoneRegistration = false, isCitizen = false;
 
  if (paidFees && hasIDCard && (hasDoneMatric || hasDoneRegistration) || isCitizen && hasIDCard) // Prioritizing the operation in the bracket which gives a false result 
 // and then combining all the AND statement on the left hand side (paidFees && hasIDCard && the False result we had from the bracket operation)  gives a false
@@ -217,4 +217,22 @@ else
  else
  {
   Console.WriteLine("student is not fully verified for all school processes:");
+  }*/
+
+
+ /*int i = 1;
+
+ do
+ {
+  Console.WriteLine(i) ;
+  i++;
+ } while (i <=5);*/
+ 
+
+
+ for (int i = 125; i<= 176; i++)
+ {
+    Console.WriteLine(i); 
  }
+ */
+ 
